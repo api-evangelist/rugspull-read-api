@@ -1,0 +1,291 @@
+name: Rugspull Read API
+description: A read-only, GET-only discovery-cache REST API for Rugspull, a self-described high-risk parody
+  DeFi protocol on BNB Smart Chain (chain id 56). Exposes rebuildable discovery/indexed-event data with
+  no write, settlement, or transaction-proxy operations; on-chain BSC contracts remain the source of financial
+  truth. Unauthenticated, free, best-effort, with no published rate limits or SLA.
+deliveryModel:
+  model: saas
+  open_source: false
+  commercial: true
+  callable_host: true
+  label: Hosted service · you call their endpoint
+  confidence: high
+  source:
+  - openapi
+  - pricing
+  generated: '2026-08-28'
+  method: derived
+accessModel:
+  pricing: unknown
+  onboarding: open
+  trial: false
+  try_now: false
+  public: true
+  gated: none
+  gated_source:
+  - onboarding
+  label: Open access
+  confidence: medium
+  source:
+  - authentication
+  - rate-limits
+  - security
+  generated: '2026-11-13'
+  method: derived
+image: https://rugspull.com/assets/og-mechanism.png
+url: https://raw.githubusercontent.com/api-evangelist/rugspull-read-api/refs/heads/main/apis.yml
+created: '2026-07-19'
+modified: '2026-10-06'
+specificationVersion: '0.23'
+tags:
+- BNB Smart Chain
+- BSC
+- wbnb
+- Read Only
+- OpenAPI
+- High Risk
+- discovery-cache
+- DeFi
+- Web3
+- crypto-market-data
+- Indexer
+tags_raw:
+- bnb-smart-chain
+- bsc
+- wbnb
+- read-only
+- openapi
+- high-risk
+- discovery-cache
+- defi
+- web3
+- crypto-market-data
+- indexer
+apis:
+- aid: rugspull-read-api:rugspull-read-api-indexer-api
+  name: Rugspull Read API Indexer API
+  description: Read-only indexer checkpoints and warnings.
+  humanURL: https://rugspull.com/api-reference
+  tags:
+  - Indexer
+  properties:
+  - type: OpenAPI
+    url: openapi/rugspull-read-api-indexer-api-openapi.yml
+  - type: PostmanCollection
+    url: https://rugspull.com/rugspull-read.postman_collection.json
+  - type: LLMSTxt
+    url: https://rugspull.com/llms.txt
+  - type: Documentation
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+  - type: PostmanCollection
+    url: collections/rugspull-read-api.postman_collection.json
+  - type: Postman
+    url: collections/rugspull-read-api.postman_collection.json
+  - type: LLMsTxt
+    url: llms/rugspull-read-api-llms.txt
+  - type: APIReference
+    url: https://rugspull.com/api-reference
+  - type: DeveloperPortal
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+  - type: GettingStarted
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md#read-the-public-cache
+  - type: APIsJSON
+    url: https://rugspull.com/.well-known/apis.json
+- aid: rugspull-read-api:rugspull-read-api-market-api
+  name: Rugspull Read API Market API
+  description: Event-derived market points and sparklines; not a price oracle.
+  humanURL: https://rugspull.com/api-reference
+  tags:
+  - Markets
+  tags_raw:
+  - Market
+  properties:
+  - type: OpenAPI
+    url: openapi/rugspull-read-api-market-api-openapi.yml
+  - type: PostmanCollection
+    url: https://rugspull.com/rugspull-read.postman_collection.json
+  - type: LLMSTxt
+    url: https://rugspull.com/llms.txt
+  - type: Documentation
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+  - type: PostmanCollection
+    url: collections/rugspull-read-api.postman_collection.json
+  - type: Postman
+    url: collections/rugspull-read-api.postman_collection.json
+  - type: LLMsTxt
+    url: llms/rugspull-read-api-llms.txt
+  - type: APIReference
+    url: https://rugspull.com/api-reference
+  - type: DeveloperPortal
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+  - type: GettingStarted
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md#read-the-public-cache
+  - type: APIsJSON
+    url: https://rugspull.com/.well-known/apis.json
+- aid: rugspull-read-api:rugspull-read-api-objects-api
+  name: Rugspull Read API Objects API
+  description: Public immutable metadata and image objects.
+  humanURL: https://rugspull.com/api-reference
+  tags:
+  - Objects
+  properties:
+  - type: OpenAPI
+    url: openapi/rugspull-read-api-objects-api-openapi.yml
+  - type: PostmanCollection
+    url: https://rugspull.com/rugspull-read.postman_collection.json
+  - type: LLMSTxt
+    url: https://rugspull.com/llms.txt
+  - type: Documentation
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+  - type: PostmanCollection
+    url: collections/rugspull-read-api.postman_collection.json
+  - type: Postman
+    url: collections/rugspull-read-api.postman_collection.json
+  - type: LLMsTxt
+    url: llms/rugspull-read-api-llms.txt
+  - type: APIReference
+    url: https://rugspull.com/api-reference
+  - type: DeveloperPortal
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+  - type: GettingStarted
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md#read-the-public-cache
+  - type: APIsJSON
+    url: https://rugspull.com/.well-known/apis.json
+- aid: rugspull-read-api:rugspull-read-api-rugs-api
+  name: Rugspull Read API Rugs API
+  description: Current-Factory discovery cache and indexed event records.
+  humanURL: https://rugspull.com/api-reference
+  tags:
+  - Rugs
+  properties:
+  - type: OpenAPI
+    url: openapi/rugspull-read-api-rugs-api-openapi.yml
+  - type: PostmanCollection
+    url: https://rugspull.com/rugspull-read.postman_collection.json
+  - type: LLMSTxt
+    url: https://rugspull.com/llms.txt
+  - type: Documentation
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+  - type: PostmanCollection
+    url: collections/rugspull-read-api.postman_collection.json
+  - type: Postman
+    url: collections/rugspull-read-api.postman_collection.json
+  - type: LLMsTxt
+    url: llms/rugspull-read-api-llms.txt
+  - type: APIReference
+    url: https://rugspull.com/api-reference
+  - type: DeveloperPortal
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+  - type: GettingStarted
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md#read-the-public-cache
+  - type: APIsJSON
+    url: https://rugspull.com/.well-known/apis.json
+- aid: rugspull-read-api:rugspull-read-api-service-api
+  name: Rugspull Read API Service API
+  description: Liveness and public configuration.
+  humanURL: https://rugspull.com/api-reference
+  tags:
+  - Services
+  tags_raw:
+  - Service
+  properties:
+  - type: OpenAPI
+    url: openapi/rugspull-read-api-service-api-openapi.yml
+  - type: PostmanCollection
+    url: https://rugspull.com/rugspull-read.postman_collection.json
+  - type: LLMSTxt
+    url: https://rugspull.com/llms.txt
+  - type: Documentation
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+  - type: PostmanCollection
+    url: collections/rugspull-read-api.postman_collection.json
+  - type: Postman
+    url: collections/rugspull-read-api.postman_collection.json
+  - type: LLMsTxt
+    url: llms/rugspull-read-api-llms.txt
+  - type: APIReference
+    url: https://rugspull.com/api-reference
+  - type: DeveloperPortal
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+  - type: GettingStarted
+    url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md#read-the-public-cache
+  - type: APIsJSON
+    url: https://rugspull.com/.well-known/apis.json
+maintainers:
+- FN: Rugspull
+  email: info@rugspull.com
+  url: https://rugspull.com/security-model
+  x-source: https://rugspull.com/.well-known/apis.json
+common:
+- url: https://rugspull.com/feed.xml
+  type: BlogRSS
+- type: Website
+  url: https://rugspull.com
+- type: AgenticAccess
+  url: agentic-access/rugspull-read-api-agentic-access.yml
+- type: VulnerabilityDisclosure
+  url: security/rugspull-read-api-vulnerability-disclosure.yml
+- type: DomainSecurity
+  url: security/rugspull-read-api-domain-security.yml
+- type: Documentation
+  url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+- type: APIReference
+  url: https://rugspull.com/api-reference
+- type: DeveloperPortal
+  url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md
+- type: GettingStarted
+  url: https://github.com/pqchase/rugspull/blob/main/docs/INTEGRATION.md#read-the-public-cache
+- type: GitHubOrganization
+  url: https://github.com/pqchase/rugspull
+- type: Support
+  url: https://github.com/pqchase/rugspull/issues
+- type: Postman
+  url: collections/rugspull-read-api.postman_collection.json
+- type: LLMsTxt
+  url: llms/rugspull-read-api-llms.txt
+- type: WellKnown
+  url: well-known/rugspull-read-api-well-known.yml
+- type: APICatalog
+  url: well-known/rugspull-read-api-api-catalog.json
+- type: SecurityTxt
+  url: well-known/rugspull-read-api-security.txt
+- type: Security
+  url: security/rugspull-read-api-vulnerability-disclosure.yml
+- type: Authentication
+  url: authentication/rugspull-read-api-authentication.yml
+- type: Conventions
+  url: conventions/rugspull-read-api-conventions.yml
+- type: Idempotency
+  url: conventions/rugspull-read-api-conventions.yml
+- type: ErrorCatalog
+  url: errors/rugspull-read-api-problem-types.yml
+- type: Lifecycle
+  url: lifecycle/rugspull-read-api-lifecycle.yml
+- type: ChangeLog
+  url: changelog/rugspull-read-api-changelog.yml
+- type: Conformance
+  url: conformance/rugspull-read-api-conformance.yml
+- type: Packages
+  url: packages/rugspull-read-api-packages.yml
+- type: RateLimits
+  url: rate-limits/rugspull-read-api-rate-limits.yml
+- type: Plans
+  url: plans/rugspull-read-api-plans-pricing.yml
+- type: DataModel
+  url: data-model/rugspull-read-api-data-model.yml
+- type: Examples
+  url: examples/rugspull-read-api-examples.yml
+- type: Overlay
+  url: overlays/rugspull-read-api-read-api-overlay.yaml
+- type: AgentSkill
+  url: skills/_index.yml
+generated:
+  by: apis.io/add
+  model: claude-opus-4-8
+  confidence: 95
+  at: '2026-07-19T04:30:26.648Z'
+x-enrichment:
+  date: '2026-08-11'
+  status: enriched
+  artifacts_added: 30
+  pass: local-v1
