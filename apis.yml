@@ -1,3 +1,4 @@
+aid: rugspull-read-api
 name: Rugspull Read API
 description: A read-only, GET-only discovery-cache REST API for Rugspull, a self-described high-risk parody
   DeFi protocol on BNB Smart Chain (chain id 56). Exposes rebuildable discovery/indexed-event data with
@@ -30,7 +31,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://rugspull.com/assets/og-mechanism.png
 url: https://raw.githubusercontent.com/api-evangelist/rugspull-read-api/refs/heads/main/apis.yml
